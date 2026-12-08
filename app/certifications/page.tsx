@@ -10,6 +10,7 @@ import { certificationsTier1, certificationsTier2 } from '@/lib/content'
 
 const issuerColors: Record<string, string> = {
   IBM: 'border-accent-1/30 bg-accent-1/5 text-accent-1',
+  'Claude Academy': 'border-accent-warn/30 bg-accent-warn/5 text-accent-warn',
   Intel: 'border-accent-2/30 bg-accent-2/5 text-accent-2',
   Microsoft: 'border-accent-3/30 bg-accent-3/5 text-accent-3',
   'Codec Technologies': 'border-accent-1/30 bg-accent-1/5 text-accent-1',
@@ -21,10 +22,10 @@ const issuerColors: Record<string, string> = {
 }
 
 const statsSummary = [
-  { value: 8, label: 'Core AI & Data Credentials', suffix: '', icon: ShieldCheck },
+  { value: certificationsTier1.length, label: 'Core AI & Data Credentials', suffix: '', icon: ShieldCheck },
   { value: 5, label: 'Technical Domain Pillars', suffix: '', icon: Sparkles },
   { value: 120, label: 'Verified Structured Hours', suffix: '+', icon: Hourglass },
-  { value: 13, label: 'Total Career Milestones', suffix: '', icon: Bookmark },
+  { value: certificationsTier1.length + certificationsTier2.length, label: 'Total Career Milestones', suffix: '', icon: Bookmark },
 ]
 
 export default function CertificationsPage() {

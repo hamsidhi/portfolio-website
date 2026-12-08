@@ -338,6 +338,8 @@ export interface Certification {
 }
 
 export const certificationsTier1: Certification[] = [
+  { name: 'AI Fluency: Framework and Foundations', issuer: 'Claude Academy', credentialUrl: 'https://academy.claude.com/verify/91b3dd515a42426e16e6142f4fe001f9', date: '2026' },
+  { name: 'Claude 101', issuer: 'Claude Academy', credentialUrl: 'https://academy.claude.com/verify/17d47888d471d6b001fdff4f50a89a1f', date: '2026' },
   { name: 'IBM SkillsBuild: AI Aware Certificate', issuer: 'IBM', credentialUrl: '/assets/credentials/Hamza_Siddiqui_AI_AWARE_CERTIFICATE.png', date: '2024' },
   { name: 'IBM SkillsBuild: AI Appreciate Certificate', issuer: 'IBM', credentialUrl: '/assets/credentials/Hamza_Siddiqui_AI_APPRECIATE_CERTIFICATE.png', date: '2024' },
   { name: 'Make Agentic AI Work for You', issuer: 'IBM', credentialUrl: '/assets/credentials/MakeAgenticAIWorkforYou_Badge20260407-30-d6j8n3.pdf', date: '2026' },
