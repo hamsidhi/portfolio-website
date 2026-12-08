@@ -59,7 +59,7 @@ export function Navbar() {
           <span className="hidden sm:inline text-foreground">{site.name}</span>
         </Link>
 
-        <div className="hidden items-center gap-0.5 md:flex">
+        <div className="hidden items-center gap-0.5 lg:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -87,7 +87,7 @@ export function Navbar() {
           <ThemeToggle />
           <Link
             href="/resume"
-            className="hidden items-center gap-1.5 rounded-lg border border-accent-1/30 bg-accent-1/10 px-3.5 py-2 text-sm font-medium text-accent-1 transition-all hover:bg-accent-1/20 hover:border-accent-1/40 md:inline-flex btn-glow"
+            className="hidden items-center gap-1.5 rounded-lg border border-accent-1/30 bg-accent-1/10 px-3.5 py-2 text-sm font-medium text-accent-1 transition-all hover:bg-accent-1/20 hover:border-accent-1/40 lg:inline-flex btn-glow"
           >
             <Download className="size-3.5" />
             Resume
@@ -98,7 +98,7 @@ export function Navbar() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
-            className="grid size-9 place-items-center rounded-lg border border-border bg-secondary/30 text-foreground md:hidden"
+            className="grid size-9 place-items-center rounded-lg border border-border bg-secondary/30 text-foreground lg:hidden"
           >
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
@@ -112,7 +112,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.2 }}
-            className="border-t border-border bg-background/95 backdrop-blur-xl md:hidden"
+            className="border-t border-border bg-background/95 backdrop-blur-xl lg:hidden"
           >
             <div className="mx-auto flex max-w-6xl flex-col gap-1 px-5 py-4">
               {navLinks.map((link) => (

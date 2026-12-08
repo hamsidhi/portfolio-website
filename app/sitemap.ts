@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/contact',
     '/certifications',
     '/experience',
+    '/course',
     '/resume',
   ].map((route) => ({
     url: `${baseUrl}${route}`,

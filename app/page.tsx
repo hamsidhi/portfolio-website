@@ -4,6 +4,7 @@ import { AgmisFeature } from '@/components/home/agmis-feature'
 import { WhyHireMe } from '@/components/home/why-hire-me'
 import { SelectedProjects } from '@/components/home/selected-projects'
 import { SpeakingHighlight } from '@/components/speaking'
+import { CourseHighlight } from '@/components/course'
 import {
   ExperienceHighlight,
   CertificationsHighlight,
@@ -24,6 +25,7 @@ export default function HomePage() {
       <div className="section-rule" aria-hidden />
       <ExperienceHighlight />
       <SpeakingHighlight />
+      <CourseHighlight />
       <CertificationsHighlight />
       <AboutPreview />
       <ContactCta />

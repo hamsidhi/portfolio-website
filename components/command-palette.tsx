@@ -115,6 +115,7 @@ export function CommandPalette() {
     { name: 'Jump to Home', path: '/' },
     { name: 'Jump to Projects', path: '/projects' },
     { name: 'Jump to Experience', path: '/experience' },
+    { name: 'Jump to Course', path: '/course' },
     { name: 'Jump to About', path: '/about' },
     { name: 'Jump to Contact', path: '/contact' },
   ]

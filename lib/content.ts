@@ -283,6 +283,34 @@ export const speakingEngagements: SpeakingEngagement[] = [
   },
 ]
 
+export const course = {
+  title: 'Applied AI for Everyday Life',
+  provider: 'AI-Daily Academy',
+  url: 'https://topmate.io/ai_daily_academy/2442440',
+  tagline: 'A 14-day, no-coding certificate course on using AI for study, jobs, work and daily life.',
+  summary:
+    'Learn to put ChatGPT, Claude and Gemini to practical use in 14 days, with no coding required. Lessons come as an Obsidian vault, backed by ready-to-use prompts and practice projects.',
+  tools: ['ChatGPT', 'Claude', 'Gemini'],
+  stats: [
+    { value: '14', label: 'Days' },
+    { value: '6', label: 'Modules' },
+    { value: '18', label: 'Lessons' },
+    { value: '52', label: 'Prompts' },
+  ],
+  includes: [
+    '6 modules and 18 lessons in an Obsidian vault',
+    '52 copy-paste prompts and a cheat sheet',
+    '6 practice projects',
+    'Verifiable Certificate of Completion',
+  ],
+  useCases: [
+    { title: 'Study', body: 'Use AI as a learning partner for your studies.' },
+    { title: 'Jobs', body: 'Put AI to work on your job search.' },
+    { title: 'Work', body: 'Apply AI to the tasks you handle at work.' },
+    { title: 'Daily Life', body: 'Make AI useful for everyday decisions and chores.' },
+  ],
+}
+
 export interface Education {
   degree: string
   institution: string
